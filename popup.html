@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>PhishGuard</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <h1>PhishGuard</h1>
+  <p>Check a link before you trust it</p>
+
+  <input
+    id="urlInput"
+    type="text"
+    placeholder="Paste URL here"
+  >
+
+  <button id="checkBtn">Check</button>
+
+  <div id="result" class="result"></div>
+  <p class="disclaimer">
+  ⚠️ This tool provides a risk-based warning, not a guarantee of safety.
+</p>
+
+  <script src="popup.js"></script>
+</body>
+</html>
